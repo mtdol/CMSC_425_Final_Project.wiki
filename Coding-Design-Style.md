@@ -1,0 +1,1 @@
+We need to figure out our process for level design and how we will organize our code in the project.
